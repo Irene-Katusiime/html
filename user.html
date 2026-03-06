@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!--creating a form element-->
+    <form>
+      <div>
+        <label for="fullname">full name</label>
+        <input
+          id="fullname"
+          name="person"
+          type="text"
+          placeholder="e.g Mary Jane"
+          required
+        />
+        <label for="username">Username</label>
+        <input
+          id="username"
+          type="text"
+          minlength="3"
+          maxlength="25"
+          placeholder="3-20characters"
+        />
+      </div>
+      <label for="password">password</label>
+      <input id="password" type="password" />
+      <div>
+        <div>
+          <label for="age">age</label>
+          <input id="age" type="number" />
+        </div>
+        <div>
+          <label for="appointment">reservation</label>
+          <input id="appointment" type="date" />
+        </div>
+        <div>
+          <label>gender</label>
+          <label
+            ><input type="radio" name="gender" value="female" />female</label
+          >
+          <label><input type="radio" name="gender" value="male" />male</label>
+        </div>
+        <div>
+          <label>skills</label>
+          <label
+            ><input type="checkbox" name="skills" value="html" />html</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="skills"
+              value="javascript"
+            />javascript</label
+          >
+          <label
+            ><input type="checkbox" name="skills" value="python" />python</label
+          >
+        </div>
+        <div>
+          <label for="state">select your country</label>
+          <select>
+            <option value="">choose</option>
+            <option value="Uganda">Uganda</option>
+            <option value="Kenya">Kenya</option>
+            <option value="Tanzania">Tanzania</option>
+            <option value="Rwanda">Rwanda</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">please leave a comment</label>
+          <textarea id="message"></textarea>
+        </div>
+        <div>
+          <label for="document">upload file or picture</label>
+          <input id="document" type="file" />
+        </div>
+        <button type="submit">submit</button>
+      </div>
+    </form>
+    <div>
+      <img src="/images/pet/cat.webp" width="300px" />
+    </div>
+  </body>
+</html>
